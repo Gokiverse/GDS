@@ -1,0 +1,117 @@
+/*
+ * GOKIVERSE — Semantic Theme Tokens
+ * Supports both Light and Dark themes via:
+ *   1. next-themes (`class="light" | "dark"` or `data-theme="light" | "dark"`)
+ *   2. System preference fallback (`prefers-color-scheme: dark`) to prevent FOUC
+ *   3. Scoped preview regions (`[data-theme="light"]` / `[data-theme="dark"]`)
+ */
+
+/* ---------------------------------------------------------------------------
+ * Light Theme (Default)
+ * ------------------------------------------------------------------------ */
+:root,
+[data-theme="light"],
+.light {
+  color-scheme: light;
+
+  /* Surfaces & Backgrounds */
+  --bg: #ffffff;
+  --bg-secondary: #f4f6fa;
+  --surface: #ffffff;
+  --surface-elevated: #f4f6fa;
+  --surface-hover: #e7ecf5;
+
+  /* Typography */
+  --fg: #151a27;
+  --fg-secondary: #656d7d;
+  --fg-inverse: #ffffff;
+
+  /* Borders (subtle divider vs >=3:1 interactive control boundary) */
+  --border: #e5e8ef;
+  --border-strong: #7a8396;
+
+  /* Accents (Royal Blue #2457E6 achieves 5.86:1 AA text contrast on #FFFFFF) */
+  --accent: #2457e6;
+  --accent-hover: #1b46c4;
+  --accent-active: #163aa3;
+  --accent-secondary: #4d8dff;
+  --accent-text: #2457e6;
+  --accent-fg: #ffffff;
+  --accent-soft: #eef3fe;
+  --accent-soft-fg: #1b46c4;
+
+  /* Focus Ring & Subtle Elevation */
+  --focus-ring: #2457e6;
+  --shadow-sm: 0 1px 2px 0 rgb(8 13 27 / 0.05);
+  --shadow-md: 0 8px 24px -12px rgb(8 13 27 / 0.12);
+}
+
+/* ---------------------------------------------------------------------------
+ * Dark Theme — System Preference Fallback (Before JS hydration)
+ * ------------------------------------------------------------------------ */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]):not(.light) {
+    color-scheme: dark;
+
+    --bg: #080d1b;
+    --bg-secondary: #10182a;
+    --surface: #10182a;
+    --surface-elevated: #141e35;
+    --surface-hover: #19243d;
+
+    --fg: #ffffff;
+    --fg-secondary: #9299a9;
+    --fg-inverse: #080d1b;
+
+    --border: #263149;
+    --border-strong: #5e7196;
+
+    /* Electric Blue #4D8DFF achieves 6.06:1 AA text contrast on #080D1B */
+    --accent: #2457e6;
+    --accent-hover: #1b46c4;
+    --accent-active: #163aa3;
+    --accent-secondary: #4d8dff;
+    --accent-text: #4d8dff;
+    --accent-fg: #ffffff;
+    --accent-soft: #132142;
+    --accent-soft-fg: #75a7ff;
+
+    --focus-ring: #4d8dff;
+    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.35);
+    --shadow-md: 0 10px 28px -12px rgb(0 0 0 / 0.55);
+  }
+}
+
+/* ---------------------------------------------------------------------------
+ * Dark Theme — Explicit Class / Data Attribute Override
+ * ------------------------------------------------------------------------ */
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  --bg: #080d1b;
+  --bg-secondary: #10182a;
+  --surface: #10182a;
+  --surface-elevated: #141e35;
+  --surface-hover: #19243d;
+
+  --fg: #ffffff;
+  --fg-secondary: #9299a9;
+  --fg-inverse: #080d1b;
+
+  --border: #263149;
+  --border-strong: #5e7196;
+
+  --accent: #2457e6;
+  --accent-hover: #1b46c4;
+  --accent-active: #163aa3;
+  --accent-secondary: #4d8dff;
+  --accent-text: #4d8dff;
+  --accent-fg: #ffffff;
+  --accent-soft: #132142;
+  --accent-soft-fg: #75a7ff;
+
+  --focus-ring: #4d8dff;
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.35);
+  --shadow-md: 0 10px 28px -12px rgb(0 0 0 / 0.55);
+}

@@ -1,0 +1,240 @@
+/*
+ * GOKIVERSE — Design System Bridge & Interaction Foundation
+ * Connects CSS tokens to Tailwind v4 theme utilities, establishes base
+ * typography, accessible focus states, micro-interactions, and reduced motion.
+ */
+
+@theme inline {
+  /* Semantic Theme Colors */
+  --color-background: var(--bg);
+  --color-background-secondary: var(--bg-secondary);
+  --color-surface: var(--surface);
+  --color-surface-elevated: var(--surface-elevated);
+  --color-surface-hover: var(--surface-hover);
+
+  --color-foreground: var(--fg);
+  --color-foreground-secondary: var(--fg-secondary);
+  --color-foreground-inverse: var(--fg-inverse);
+
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-active: var(--accent-active);
+  --color-accent-secondary: var(--accent-secondary);
+  --color-accent-text: var(--accent-text);
+  --color-accent-foreground: var(--accent-fg);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-soft-foreground: var(--accent-soft-fg);
+  --color-focus-ring: var(--focus-ring);
+
+  /* Brand Constants */
+  --color-brand-navy: var(--brand-deep-navy);
+  --color-brand-royal: var(--brand-royal-blue);
+  --color-brand-electric: var(--brand-electric-blue);
+
+  /* Fonts */
+  --font-display: var(--font-display-family);
+  --font-sans: var(--font-body-family);
+  --font-mono: var(--font-mono-family);
+
+  /* Border Radii */
+  --radius-xs: var(--radius-xs);
+  --radius-sm: var(--radius-sm);
+  --radius-md: var(--radius-md);
+  --radius-lg: var(--radius-lg);
+}
+
+/* ---------------------------------------------------------------------------
+ * Base Document Defaults
+ * ------------------------------------------------------------------------ */
+@layer base {
+  html {
+    background-color: var(--bg);
+    color: var(--fg);
+    font-family: var(--font-body-family);
+    text-rendering: optimizeLegibility;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--fg);
+    font-family: var(--font-body-family);
+    font-size: var(--text-body-size);
+    line-height: var(--leading-relaxed);
+    transition:
+      background-color var(--duration-base) var(--ease-standard),
+      color var(--duration-base) var(--ease-standard);
+  }
+
+  ::selection {
+    background-color: var(--accent);
+    color: var(--accent-fg);
+  }
+
+  /* Accessible keyboard focus visibility across all interactive elements */
+  :focus-visible {
+    outline: var(--border-width-thick) solid var(--focus-ring);
+    outline-offset: 2px;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+ * Typography Hierarchy Utilities
+ * ------------------------------------------------------------------------ */
+@layer components {
+  .gv-display {
+    font-family: var(--font-display-family);
+    font-size: var(--text-display-size);
+    font-weight: var(--weight-semibold);
+    line-height: var(--leading-display);
+    letter-spacing: var(--tracking-display);
+  }
+
+  .gv-h1 {
+    font-family: var(--font-display-family);
+    font-size: var(--text-h1-size);
+    font-weight: var(--weight-semibold);
+    line-height: var(--leading-tight);
+    letter-spacing: var(--tracking-h1);
+  }
+
+  .gv-h2 {
+    font-family: var(--font-display-family);
+    font-size: var(--text-h2-size);
+    font-weight: var(--weight-semibold);
+    line-height: var(--leading-snug);
+    letter-spacing: var(--tracking-h2);
+  }
+
+  .gv-h3 {
+    font-family: var(--font-display-family);
+    font-size: var(--text-h3-size);
+    font-weight: var(--weight-medium);
+    line-height: var(--leading-heading);
+    letter-spacing: var(--tracking-h3);
+  }
+
+  .gv-h4 {
+    font-family: var(--font-display-family);
+    font-size: var(--text-h4-size);
+    font-weight: var(--weight-medium);
+    line-height: var(--leading-heading);
+    letter-spacing: var(--tracking-h4);
+  }
+
+  .gv-body-lg {
+    font-family: var(--font-body-family);
+    font-size: var(--text-body-lg-size);
+    font-weight: var(--weight-regular);
+    line-height: var(--leading-relaxed);
+  }
+
+  .gv-body {
+    font-family: var(--font-body-family);
+    font-size: var(--text-body-size);
+    font-weight: var(--weight-regular);
+    line-height: var(--leading-relaxed);
+  }
+
+  .gv-body-sm {
+    font-family: var(--font-body-family);
+    font-size: var(--text-body-sm-size);
+    font-weight: var(--weight-regular);
+    line-height: var(--leading-normal);
+  }
+
+  .gv-eyebrow {
+    font-family: var(--font-mono-family);
+    font-size: var(--text-eyebrow-size);
+    font-weight: var(--weight-medium);
+    line-height: var(--leading-ui);
+    letter-spacing: var(--tracking-eyebrow);
+    text-transform: uppercase;
+  }
+
+  .gv-tech {
+    font-family: var(--font-mono-family);
+    font-size: var(--text-tech-size);
+    font-weight: var(--weight-regular);
+    line-height: var(--leading-normal);
+    letter-spacing: var(--tracking-tech);
+  }
+
+  .gv-nav {
+    font-family: var(--font-body-family);
+    font-size: var(--text-nav-size);
+    font-weight: var(--weight-medium);
+    line-height: var(--leading-ui);
+    letter-spacing: var(--tracking-normal);
+  }
+
+  .gv-button-text {
+    font-family: var(--font-body-family);
+    font-size: var(--text-button-size);
+    font-weight: var(--weight-medium);
+    line-height: var(--leading-ui);
+    letter-spacing: var(--tracking-button);
+  }
+
+  /* Subtle Editorial Link Micro-Interaction */
+  .gv-link {
+    color: var(--accent-text);
+    text-decoration: underline;
+    text-decoration-color: transparent;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.22em;
+    transition:
+      color var(--duration-fast) var(--ease-standard),
+      text-decoration-color var(--duration-fast) var(--ease-standard);
+  }
+
+  .gv-link:hover {
+    text-decoration-color: currentColor;
+  }
+
+  .gv-link:active {
+    opacity: 0.8;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+ * Lenis Smooth Scrolling Compatibility
+ * Prevents native CSS smooth scroll from competing with Lenis / ScrollTrigger.
+ * ------------------------------------------------------------------------ */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+/* ---------------------------------------------------------------------------
+ * Accessibility — Reduced Motion Support
+ * ------------------------------------------------------------------------ */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
