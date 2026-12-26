@@ -7,29 +7,41 @@ function resolveSiteUrl(): string {
   const vercelProd = process.env.VERCEL_PROJECT_PRODUCTION_URL?.trim();
   if (vercelProd) return `https://${vercelProd.replace(/\/$/, "")}`;
 
-  const vercelPreview = process.env.VERCEL_URL?.trim();
-  if (vercelPreview) return `https://${vercelPreview.replace(/\/$/, "")}`;
-
-  return "http://localhost:3000";
+  return "https://gokiversedigitalsolution.com";
 }
 
 export const siteConfig: SiteConfig = {
-  name: "GOKIVERSE",
+  name: "GOKIVERSE Digital Solutions",
   tagline: "Build Ideas, Make Them Work.",
   description:
-    "GOKIVERSE designs, develops, and delivers meaningful digital experiences that help businesses turn ambitious ideas into working solutions.",
+    "From custom software and web applications to AI-powered automation, GOKIVERSE Digital Solutions helps businesses innovate, scale, and succeed through technology.",
   language: "en",
   locale: "en_US",
   url: resolveSiteUrl(),
   keywords: [
-    "GOKIVERSE",
-    "creative digital agency",
-    "software company",
+    "GOKIVERSE Digital Solutions",
+    "software development",
     "web development",
     "mobile app development",
-    "UI/UX design",
     "AI and automation",
+    "UI/UX design",
+    "digital marketing",
     "cloud solutions",
     "branding",
+    "Chennai",
+    "India",
   ],
 };
+
+export const officialContact = {
+  email: "gokiverse20@gmail.com",
+  phoneDisplay: "+91 9488502174",
+  phoneHref: "tel:+919488502174",
+  whatsappUrl:
+    "https://wa.me/919488502174?text=Hi%20GOKIVERSE%20Digital%20Solutions%2C%20I%27d%20like%20to%20discuss%20a%20project.",
+  location: "Chennai, Tamil Nadu, India",
+  mapsEmbedUrl:
+    "https://www.google.com/maps?q=Chennai,+Tamil+Nadu,+India&output=embed",
+  mapsLinkUrl:
+    "https://www.google.com/maps/search/?api=1&query=Chennai%2C+Tamil+Nadu%2C+India",
+} as const;

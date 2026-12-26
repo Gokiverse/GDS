@@ -4,6 +4,7 @@ export { CareersPreviewSection } from "./CareersPreviewSection";
 export { ContactCTA } from "./ContactCTA";
 export { FaqSection } from "./FaqSection";
 export { HeroSection } from "./HeroSection";
+export { IndustriesSection } from "./IndustriesSection";
 export { InsightsPreviewSection } from "./InsightsPreviewSection";
 export { PortfolioSection } from "./PortfolioSection";
 export { ProcessSection } from "./ProcessSection";

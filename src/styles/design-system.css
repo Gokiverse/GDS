@@ -33,6 +33,7 @@
   --color-brand-navy: var(--brand-deep-navy);
   --color-brand-royal: var(--brand-royal-blue);
   --color-brand-electric: var(--brand-electric-blue);
+  --color-brand-gold: var(--accent-gold);
 
   /* Fonts */
   --font-display: var(--font-display-family);

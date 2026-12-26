@@ -138,10 +138,10 @@ export function ServiceCard({ service }: ServiceCardProps) {
                   {service.engagementNote}
                 </Text>
                 <Link
-                  href={`/contact?service=${service.slug}`}
+                  href={`/services/${service.slug === "branding-creative-design" ? "branding-creative" : service.slug}`}
                   className="gv-link gv-body-sm inline-flex items-center gap-1.5 font-medium"
                 >
-                  <span>Discuss {service.title}</span>
+                  <span>Explore {service.title}</span>
                   <ArrowUpRight className="h-4 w-4 shrink-0" aria-hidden="true" />
                 </Link>
               </div>

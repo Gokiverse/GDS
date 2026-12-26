@@ -1,115 +1,107 @@
 /*
- * GOKIVERSE — Semantic Theme Tokens
- * Supports both Light and Dark themes via:
- *   1. next-themes (`class="light" | "dark"` or `data-theme="light" | "dark"`)
- *   2. System preference fallback (`prefers-color-scheme: dark`) to prevent FOUC
- *   3. Scoped preview regions (`[data-theme="light"]` / `[data-theme="dark"]`)
+ * GOKIVERSE Digital Solutions — Semantic Theme Tokens
+ * Supports Light, Dark, and System preference via next-themes + data-theme.
  *
- * Brand System:
- *   Primary Navy #071426 | Deep Navy #0A1F44 | Royal Blue #245BDB
- *   Electric Blue #397BFF | White #FFFFFF | Soft White #F5F7FB | Muted Grey #A7B1C2
+ * Official Brand Palette:
+ *   Primary Royal Blue #123B8B | Electric Blue #2563EB | Golden Yellow #F59E0B
+ *   Midnight Navy #0B1220 | Light BG #F8FAFC | Surface #FFFFFF
+ *   Primary Text #0F172A | Secondary Text #64748B | Border #E2E8F0
  */
 
-/* ---------------------------------------------------------------------------
- * Light Theme
- * ------------------------------------------------------------------------ */
 :root,
 [data-theme="light"],
 .light {
   color-scheme: light;
 
-  --bg: #ffffff;
-  --bg-secondary: #f5f7fb;
+  --bg: #f8fafc;
+  --bg-secondary: #f1f5f9;
   --surface: #ffffff;
-  --surface-elevated: #f5f7fb;
-  --surface-hover: #e7edf7;
+  --surface-elevated: #f8fafc;
+  --surface-hover: #e8eef7;
 
-  --fg: #071426;
-  --fg-secondary: #536076;
+  --fg: #0f172a;
+  --fg-secondary: #526074;
   --fg-inverse: #ffffff;
 
-  --border: #dfe5f0;
-  --border-strong: #738199;
+  --border: #e2e8f0;
+  --border-strong: #64748b;
 
-  --accent: #245bdb;
-  --accent-hover: #1d4bb8;
-  --accent-active: #173d96;
-  --accent-secondary: #397bff;
-  --accent-text: #245bdb;
+  --accent: #123b8b;
+  --accent-hover: #0e3073;
+  --accent-active: #0a2459;
+  --accent-secondary: #2563eb;
+  --accent-text: #123b8b;
   --accent-fg: #ffffff;
-  --accent-soft: #ecf2ff;
-  --accent-soft-fg: #1d4bb8;
+  --accent-soft: #e8effd;
+  --accent-soft-fg: #123b8b;
+  --accent-gold: #f59e0b;
 
-  --focus-ring: #245bdb;
-  --shadow-sm: 0 1px 2px 0 rgb(7 20 38 / 0.05);
-  --shadow-md: 0 12px 32px -14px rgb(7 20 38 / 0.14);
+  --focus-ring: #2563eb;
+  --shadow-sm: 0 1px 2px 0 rgb(15 23 42 / 0.05);
+  --shadow-md: 0 12px 32px -14px rgb(15 23 42 / 0.14);
 }
 
-/* ---------------------------------------------------------------------------
- * Dark Theme — System Preference Fallback (Before JS hydration)
- * ------------------------------------------------------------------------ */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]):not(.light) {
     color-scheme: dark;
 
-    --bg: #071426;
-    --bg-secondary: #0a1f44;
-    --surface: #0b1c39;
-    --surface-elevated: #10254b;
-    --surface-hover: #152e5c;
+    --bg: #0b1220;
+    --bg-secondary: #101a2e;
+    --surface: #111c32;
+    --surface-elevated: #162440;
+    --surface-hover: #1d2f52;
 
     --fg: #ffffff;
-    --fg-secondary: #a7b1c2;
-    --fg-inverse: #071426;
+    --fg-secondary: #94a3b8;
+    --fg-inverse: #0b1220;
 
-    --border: #1e355d;
-    --border-strong: #4d6b99;
+    --border: #1e293b;
+    --border-strong: #4e6385;
 
-    --accent: #245bdb;
-    --accent-hover: #1d4bb8;
-    --accent-active: #173d96;
-    --accent-secondary: #397bff;
-    --accent-text: #5b94ff;
+    --accent: #2563eb;
+    --accent-hover: #1d4ed8;
+    --accent-active: #1e40af;
+    --accent-secondary: #60a5fa;
+    --accent-text: #60a5fa;
     --accent-fg: #ffffff;
-    --accent-soft: #102652;
-    --accent-soft-fg: #8bb4ff;
+    --accent-soft: #14264a;
+    --accent-soft-fg: #93c5fd;
+    --accent-gold: #f59e0b;
 
-    --focus-ring: #5b94ff;
+    --focus-ring: #60a5fa;
     --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.4);
     --shadow-md: 0 14px 36px -14px rgb(0 0 0 / 0.65);
   }
 }
 
-/* ---------------------------------------------------------------------------
- * Dark Theme — Explicit Class / Data Attribute Override
- * ------------------------------------------------------------------------ */
 [data-theme="dark"],
 .dark {
   color-scheme: dark;
 
-  --bg: #071426;
-  --bg-secondary: #0a1f44;
-  --surface: #0b1c39;
-  --surface-elevated: #10254b;
-  --surface-hover: #152e5c;
+  --bg: #0b1220;
+  --bg-secondary: #101a2e;
+  --surface: #111c32;
+  --surface-elevated: #162440;
+  --surface-hover: #1d2f52;
 
   --fg: #ffffff;
-  --fg-secondary: #a7b1c2;
-  --fg-inverse: #071426;
+  --fg-secondary: #94a3b8;
+  --fg-inverse: #0b1220;
 
-  --border: #1e355d;
-  --border-strong: #4d6b99;
+  --border: #1e293b;
+  --border-strong: #4e6385;
 
-  --accent: #245bdb;
-  --accent-hover: #1d4bb8;
-  --accent-active: #173d96;
-  --accent-secondary: #397bff;
-  --accent-text: #5b94ff;
+  --accent: #2563eb;
+  --accent-hover: #1d4ed8;
+  --accent-active: #1e40af;
+  --accent-secondary: #60a5fa;
+  --accent-text: #60a5fa;
   --accent-fg: #ffffff;
-  --accent-soft: #102652;
-  --accent-soft-fg: #8bb4ff;
+  --accent-soft: #14264a;
+  --accent-soft-fg: #93c5fd;
+  --accent-gold: #f59e0b;
 
-  --focus-ring: #5b94ff;
+  --focus-ring: #60a5fa;
   --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.4);
   --shadow-md: 0 14px 36px -14px rgb(0 0 0 / 0.65);
 }

@@ -70,9 +70,9 @@ export function HeroSection() {
                 variant="display"
                 className="mt-6 max-w-3xl"
               >
-                <TextReveal lines={["BUILDING IDEAS", "INTO"]} />
+                <TextReveal lines={["WE TURN YOUR", "DIGITAL IDEAS INTO"]} />
                 <span className="text-accent-text">
-                  <TextReveal lines={["DIGITAL REALITY."]} />
+                  <TextReveal lines={["REAL-WORLD SOLUTIONS."]} />
                 </span>
               </Heading>
 
@@ -83,9 +83,9 @@ export function HeroSection() {
                   measure="lead"
                   className="mt-6"
                 >
-                  We design, develop, and deliver meaningful digital experiences
-                  that help businesses turn ambitious ideas into working
-                  solutions.
+                  From custom software and web applications to AI-powered
+                  automation, we help businesses innovate, scale, and succeed
+                  through technology.
                 </Text>
               </div>
 
@@ -102,7 +102,7 @@ export function HeroSection() {
                       className: "w-full sm:w-auto",
                     })}
                   >
-                    <span>Start a Project</span>
+                    <span>Start Your Project</span>
                     <ArrowUpRight
                       className="h-4 w-4 shrink-0"
                       aria-hidden="true"
@@ -112,14 +112,14 @@ export function HeroSection() {
 
                 <MotionButtonWrap className="w-full sm:w-auto">
                   <Link
-                    href="/work"
+                    href="/services"
                     className={buttonVariants({
                       variant: "outline",
                       size: "lg",
                       className: "w-full sm:w-auto",
                     })}
                   >
-                    <span>Explore Our Work</span>
+                    <span>Explore Our Services</span>
                   </Link>
                 </MotionButtonWrap>
               </div>

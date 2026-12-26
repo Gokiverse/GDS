@@ -6,6 +6,7 @@ import {
   ContactCTA,
   FaqSection,
   HeroSection,
+  IndustriesSection,
   InsightsPreviewSection,
   PortfolioSection,
   ProcessSection,
@@ -14,7 +15,7 @@ import {
   ValuesSection,
   WhyChooseUsSection,
 } from "@/components/sections";
-import { siteConfig } from "@/lib/site";
+import { officialContact, siteConfig } from "@/lib/site";
 
 export const metadata: Metadata = {
   alternates: {
@@ -31,6 +32,14 @@ const structuredData = {
       url: siteConfig.url,
       description: siteConfig.description,
       slogan: siteConfig.tagline,
+      email: officialContact.email,
+      telephone: officialContact.phoneDisplay,
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: "Chennai",
+        addressRegion: "Tamil Nadu",
+        addressCountry: "IN",
+      },
     },
     {
       "@type": "WebSite",
@@ -55,9 +64,10 @@ export default function HomePage() {
       <BrandStatement />
       <AboutSection />
       <ServicesSection />
+      <WhyChooseUsSection />
+      <IndustriesSection />
       <PortfolioSection />
       <TechnologiesSection />
-      <WhyChooseUsSection />
       <ProcessSection />
       <ValuesSection />
       <FaqSection />

@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { BackToTop } from "./BackToTop";
 import { Footer } from "./Footer";
 import { Navbar } from "./Navbar";
 
@@ -20,6 +21,7 @@ export function MainLayout({ children }: MainLayoutProps) {
         {children}
       </main>
       <Footer />
+      <BackToTop />
     </div>
   );
 }

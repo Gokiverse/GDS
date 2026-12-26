@@ -1,13 +1,9 @@
 import { services } from "@/data/services";
+import { officialContact, siteConfig } from "@/lib/site";
 
 export interface NavItem {
   readonly label: string;
   readonly href: string;
-}
-
-export interface ContactPlaceholder {
-  readonly label: string;
-  readonly placeholder: string;
 }
 
 export interface SocialLink {
@@ -15,18 +11,13 @@ export interface SocialLink {
   readonly href: string;
 }
 
-export interface LegalItem {
-  readonly label: string;
-  readonly note: string;
-}
-
 export const primaryNavItems: readonly NavItem[] = [
   { label: "Home", href: "/" },
   { label: "About", href: "/about" },
   { label: "Services", href: "/services" },
+  { label: "Industries", href: "/industries" },
   { label: "Work", href: "/work" },
   { label: "Process", href: "/process" },
-  { label: "Insights", href: "/insights" },
   { label: "Contact", href: "/contact" },
 ];
 
@@ -39,6 +30,7 @@ export const footerQuickLinks: readonly NavItem[] = [
   { label: "Home", href: "/" },
   { label: "About", href: "/about" },
   { label: "Services", href: "/services" },
+  { label: "Industries", href: "/industries" },
   { label: "Work", href: "/work" },
   { label: "Our Process", href: "/process" },
   { label: "Insights", href: "/insights" },
@@ -48,20 +40,24 @@ export const footerQuickLinks: readonly NavItem[] = [
 
 export const serviceNavItems: readonly NavItem[] = services.map((service) => ({
   label: service.title,
-  href: service.href,
+  href: `/services/${service.slug === "branding-creative-design" ? "branding-creative" : service.slug}`,
 }));
 
-export const contactPlaceholders: readonly ContactPlaceholder[] = [
-  { label: "Business Email", placeholder: "To be configured" },
-  { label: "Phone Number", placeholder: "To be configured" },
-  { label: "Location", placeholder: "To be configured" },
-];
+export const verifiedFooterContact = {
+  email: officialContact.email,
+  phoneDisplay: officialContact.phoneDisplay,
+  phoneHref: officialContact.phoneHref,
+  whatsappUrl: officialContact.whatsappUrl,
+  location: officialContact.location,
+  website: siteConfig.url,
+} as const;
 
 export const socialLinks: readonly SocialLink[] = [];
 
-export const legalPlaceholders: readonly LegalItem[] = [
-  { label: "Privacy Policy", note: "Pending publication" },
-  { label: "Terms & Conditions", note: "Pending publication" },
+export const legalLinks: readonly NavItem[] = [
+  { label: "Privacy Policy", href: "/privacy-policy" },
+  { label: "Terms & Conditions", href: "/terms" },
+  { label: "Cookie Policy", href: "/cookie-policy" },
 ];
 
 export function isRouteActive(pathname: string, href: string): boolean {

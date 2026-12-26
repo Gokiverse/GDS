@@ -213,11 +213,12 @@ export interface VerifiedContactInfo {
  * Fields left `null` are never invented or displayed as fake live links.
  */
 export const verifiedContactInfo: VerifiedContactInfo = {
-  email: null,
-  phone: null,
-  whatsappUrl: null,
-  website: null,
-  location: null,
+  email: "gokiverse20@gmail.com",
+  phone: "+91 9488502174",
+  whatsappUrl:
+    "https://wa.me/919488502174?text=Hi%20GOKIVERSE%20Digital%20Solutions%2C%20I%27d%20like%20to%20discuss%20a%20project.",
+  website: "https://gokiversedigitalsolution.com",
+  location: "Chennai, Tamil Nadu, India",
 };
 
 export const contactServiceOptions: readonly string[] = [

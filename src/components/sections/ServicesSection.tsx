@@ -71,7 +71,7 @@ export function ServicesSection() {
             return (
               <Link
                 key={service.slug}
-                href={service.href}
+                href={`/services/${service.slug === "branding-creative-design" ? "branding-creative" : service.slug}`}
                 data-stagger-item
                 className="group flex h-full flex-col justify-between bg-background p-6 transition-colors duration-[var(--duration-fast)] ease-[var(--ease-standard)] hover:bg-surface-elevated lg:p-7"
               >

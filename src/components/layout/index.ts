@@ -1,3 +1,4 @@
+export { BackToTop } from "./BackToTop";
 export { Footer } from "./Footer";
 export { MainLayout } from "./MainLayout";
 export type { MainLayoutProps } from "./MainLayout";
