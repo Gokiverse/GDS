@@ -11,7 +11,7 @@ import {
 } from "@/lib/navigation";
 import { siteConfig } from "@/lib/site";
 import { cn } from "@/lib/utils";
-import { buttonVariants, Container } from "@/components/ui";
+import { BrandMark, buttonVariants, Container } from "@/components/ui";
 import { MobileMenu } from "./MobileMenu";
 import { ThemeToggle } from "./ThemeToggle";
 
@@ -61,19 +61,20 @@ export function Navbar() {
         )}
       >
         <Container className="flex h-[var(--navbar-height-mobile)] items-center justify-between gap-4 lg:h-[var(--navbar-height)]">
-          {/* Left: Clean Text-Based Brand Mark */}
+          {/* Left: GOKIVERSE GR Brand Mark */}
           <Link
             href="/"
             aria-label={`${siteConfig.name} — Home`}
-            className="shrink-0 font-display text-lg font-semibold tracking-[-0.03em] text-foreground transition-opacity duration-[var(--duration-fast)] ease-[var(--ease-standard)] hover:opacity-80 lg:text-[1.1875rem]"
+            className="inline-flex shrink-0 items-center gap-2.5 font-display text-lg font-semibold tracking-[-0.03em] text-foreground transition-opacity duration-[var(--duration-fast)] ease-[var(--ease-standard)] hover:opacity-85 lg:text-[1.125rem]"
           >
-            {siteConfig.name}
+            <BrandMark className="h-6 lg:h-7" />
+            <span>{siteConfig.name}</span>
           </Link>
 
           {/* Center: Desktop Primary Navigation */}
           <nav
             aria-label="Primary"
-            className="hidden items-center gap-1 lg:flex xl:gap-2"
+            className="hidden items-center gap-0.5 lg:flex xl:gap-1.5"
           >
             {primaryNavItems.map((item) => {
               const active = isRouteActive(pathname, item.href);
@@ -83,7 +84,7 @@ export function Navbar() {
                   href={item.href}
                   aria-current={active ? "page" : undefined}
                   className={cn(
-                    "gv-nav relative inline-flex h-10 items-center px-3",
+                    "gv-nav relative inline-flex h-10 items-center px-2.5 xl:px-3",
                     "transition-colors duration-[var(--duration-fast)] ease-[var(--ease-standard)]",
                     active
                       ? "text-foreground"
@@ -94,7 +95,7 @@ export function Navbar() {
                   <span
                     aria-hidden="true"
                     className={cn(
-                      "absolute bottom-1.5 left-3 right-3 h-[1.5px] bg-accent-text",
+                      "absolute bottom-1.5 left-2.5 right-2.5 h-[1.5px] bg-accent-text xl:left-3 xl:right-3",
                       "transition-transform duration-[var(--duration-fast)] ease-[var(--ease-standard)] origin-left",
                       active ? "scale-x-100" : "scale-x-0",
                     )}

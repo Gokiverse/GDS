@@ -1,3 +1,6 @@
+export { BrandMark } from "./BrandMark";
+export type { BrandMarkProps } from "./BrandMark";
+
 export { Button, buttonVariants } from "./Button";
 export type {
   ButtonProps,

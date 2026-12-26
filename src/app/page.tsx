@@ -2,12 +2,17 @@ import type { Metadata } from "next";
 import {
   AboutSection,
   BrandStatement,
+  CareersPreviewSection,
   ContactCTA,
+  FaqSection,
   HeroSection,
+  InsightsPreviewSection,
   PortfolioSection,
   ProcessSection,
   ServicesSection,
   TechnologiesSection,
+  ValuesSection,
+  WhyChooseUsSection,
 } from "@/components/sections";
 import { siteConfig } from "@/lib/site";
 
@@ -48,11 +53,16 @@ export default function HomePage() {
       />
       <HeroSection />
       <BrandStatement />
-      <ServicesSection />
       <AboutSection />
+      <ServicesSection />
       <PortfolioSection />
       <TechnologiesSection />
+      <WhyChooseUsSection />
       <ProcessSection />
+      <ValuesSection />
+      <FaqSection />
+      <InsightsPreviewSection />
+      <CareersPreviewSection />
       <ContactCTA />
     </>
   );

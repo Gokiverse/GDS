@@ -6,15 +6,18 @@
 
 :root {
   /* -------------------------------------------------------------------------
-   * Brand Colors (Consistent across Light & Dark themes)
+   * Brand Colors (Upgraded Master Brand System — Consistent Across Themes)
    * ---------------------------------------------------------------------- */
-  --brand-deep-navy: #080d1b;
-  --brand-royal-blue: #2457e6;
-  --brand-royal-blue-hover: #1b46c4;
-  --brand-royal-blue-active: #163aa3;
-  --brand-electric-blue: #4d8dff;
-  --brand-electric-blue-hover: #6aa0ff;
+  --brand-deep-navy: #071426;
+  --brand-navy-elevated: #0a1f44;
+  --brand-royal-blue: #245bdb;
+  --brand-royal-blue-hover: #1d4bb8;
+  --brand-royal-blue-active: #173d96;
+  --brand-electric-blue: #397bff;
+  --brand-electric-blue-hover: #5b94ff;
   --brand-white: #ffffff;
+  --brand-soft-white: #f5f7fb;
+  --brand-muted-grey: #a7b1c2;
 
   /* -------------------------------------------------------------------------
    * Typography Scale (Fluid clamp() for editorial responsiveness)

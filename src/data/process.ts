@@ -3,24 +3,41 @@ import type { ProcessStep } from "@/types/content";
 export const processSteps: readonly ProcessStep[] = [
   {
     number: "01",
-    title: "Discover",
+    title: "Discovery & Research",
     description:
-      "Understand the idea, business objectives and project requirements.",
+      "Understand business goals, requirements, target users, and challenges.",
   },
   {
     number: "02",
-    title: "Design",
+    title: "Strategy & Planning",
     description:
-      "Develop the strategy, user experience and creative direction.",
+      "Define scope, technical direction, deliverables, and project roadmap.",
   },
   {
     number: "03",
-    title: "Develop",
-    description: "Build, integrate and refine the digital solution.",
+    title: "UI/UX & Prototyping",
+    description: "Create visual direction, wireframes, and user experience.",
   },
   {
     number: "04",
-    title: "Deliver",
-    description: "Test, launch and support the final product.",
+    title: "Development & Engineering",
+    description: "Build the solution with clean, maintainable code.",
+  },
+  {
+    number: "05",
+    title: "Testing & Quality Assurance",
+    description:
+      "Test functionality, accessibility, responsiveness, and performance.",
+  },
+  {
+    number: "06",
+    title: "Deployment & Launch",
+    description: "Prepare and deploy the final production-ready solution.",
+  },
+  {
+    number: "07",
+    title: "Maintenance & Support",
+    description:
+      "Provide improvements, maintenance, and ongoing support as agreed.",
   },
 ];

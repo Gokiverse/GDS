@@ -15,8 +15,6 @@ import {
 } from "@/components/ui";
 import { siteConfig } from "@/lib/site";
 
-const HEADING_LINES = ["BUILDING", "WHAT'S NEXT."] as const;
-
 export function HeroSection() {
   return (
     <Section
@@ -32,14 +30,14 @@ export function HeroSection() {
         className="pointer-events-none absolute inset-0"
         style={{
           background:
-            "radial-gradient(circle at 76% 44%, color-mix(in srgb, var(--accent-secondary) 13%, transparent), transparent 46%), radial-gradient(circle at 18% 82%, color-mix(in srgb, var(--accent) 7%, transparent), transparent 42%)",
+            "radial-gradient(circle at 76% 44%, color-mix(in srgb, var(--accent-secondary) 15%, transparent), transparent 46%), radial-gradient(circle at 18% 82%, color-mix(in srgb, var(--accent) 8%, transparent), transparent 42%)",
         }}
       />
 
       {/* Fine Architectural Hairline Grid */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 opacity-35"
+        className="pointer-events-none absolute inset-0 opacity-30"
         style={{
           backgroundImage:
             "linear-gradient(to right, var(--border) 1px, transparent 1px), linear-gradient(to bottom, var(--border) 1px, transparent 1px)",
@@ -52,18 +50,17 @@ export function HeroSection() {
       />
 
       <HeroEntrance className="relative z-[var(--z-elevated)] flex min-h-[calc(100svh-var(--navbar-height-mobile))] flex-col justify-between lg:min-h-[calc(100svh-var(--navbar-height))]">
-        {/* Main Editorial & 3D Composition */}
         <Container className="flex flex-1 flex-col justify-center py-10 sm:py-14 lg:py-16">
           <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-8">
             {/* Editorial Copy Column */}
-            <div className="lg:col-span-6 xl:col-span-6">
+            <div className="lg:col-span-6">
               <div data-hero-eyebrow className="flex items-center gap-3">
                 <span
                   className="inline-block h-1.5 w-1.5 rounded-full bg-accent-text"
                   aria-hidden="true"
                 />
                 <Text as="span" variant="eyebrow" tone="accent">
-                  {siteConfig.name} — Ideas into Digital Reality
+                  {siteConfig.name} — Creative Technology Studio
                 </Text>
               </div>
 
@@ -73,7 +70,10 @@ export function HeroSection() {
                 variant="display"
                 className="mt-6 max-w-3xl"
               >
-                <TextReveal lines={HEADING_LINES} />
+                <TextReveal lines={["BUILDING IDEAS", "INTO"]} />
+                <span className="text-accent-text">
+                  <TextReveal lines={["DIGITAL REALITY."]} />
+                </span>
               </Heading>
 
               <div data-hero-copy>
@@ -83,8 +83,9 @@ export function HeroSection() {
                   measure="lead"
                   className="mt-6"
                 >
-                  We transform bold ideas into powerful digital experiences
-                  through technology, creativity and innovation.
+                  We design, develop, and deliver meaningful digital experiences
+                  that help businesses turn ambitious ideas into working
+                  solutions.
                 </Text>
               </div>
 
@@ -94,14 +95,14 @@ export function HeroSection() {
               >
                 <MotionButtonWrap className="w-full sm:w-auto">
                   <Link
-                    href="/work"
+                    href="/contact"
                     className={buttonVariants({
                       variant: "primary",
                       size: "lg",
                       className: "w-full sm:w-auto",
                     })}
                   >
-                    <span>Explore Our Work</span>
+                    <span>Start a Project</span>
                     <ArrowUpRight
                       className="h-4 w-4 shrink-0"
                       aria-hidden="true"
@@ -111,71 +112,36 @@ export function HeroSection() {
 
                 <MotionButtonWrap className="w-full sm:w-auto">
                   <Link
-                    href="/contact"
+                    href="/work"
                     className={buttonVariants({
                       variant: "outline",
                       size: "lg",
                       className: "w-full sm:w-auto",
                     })}
                   >
-                    <span>Start a Project</span>
+                    <span>Explore Our Work</span>
                   </Link>
                 </MotionButtonWrap>
               </div>
             </div>
 
-            {/* Interactive 3D Centerpiece — The GOKIVERSE Digital Universe */}
-            <div className="lg:col-span-6 xl:col-span-6">
+            {/* Interactive 3D Centerpiece with Bespoke GR Fallback */}
+            <div className="lg:col-span-6">
               <div
                 data-hero-stage
                 data-slot="hero-3d-visual"
-                className="relative mx-auto aspect-square w-full max-w-[23rem] sm:max-w-[27rem] lg:ml-auto lg:mr-0 lg:max-w-[34rem] xl:max-w-[36rem]"
+                className="relative mx-auto aspect-square w-full max-w-[23rem] sm:max-w-[27rem] lg:ml-auto lg:mr-0 lg:max-w-[33rem] xl:max-w-[36rem]"
               >
-                {/* Soft Halo Behind the 3D Sculpture */}
                 <div
                   aria-hidden="true"
                   className="pointer-events-none absolute inset-[8%] rounded-full"
                   style={{
                     background:
-                      "radial-gradient(circle, color-mix(in srgb, var(--accent-secondary) 18%, transparent), transparent 66%)",
+                      "radial-gradient(circle, color-mix(in srgb, var(--accent-secondary) 20%, transparent), transparent 66%)",
                   }}
                 />
-
-                {/* Minimal Corner Framing Marks */}
-                <span
-                  aria-hidden="true"
-                  className="pointer-events-none absolute left-0 top-0 h-5 w-5 border-l border-t border-border-strong/50"
-                />
-                <span
-                  aria-hidden="true"
-                  className="pointer-events-none absolute right-0 top-0 h-5 w-5 border-r border-t border-border-strong/50"
-                />
-                <span
-                  aria-hidden="true"
-                  className="pointer-events-none absolute bottom-0 left-0 h-5 w-5 border-b border-l border-border-strong/50"
-                />
-                <span
-                  aria-hidden="true"
-                  className="pointer-events-none absolute bottom-0 right-0 h-5 w-5 border-b border-r border-border-strong/50"
-                />
-
-                {/* Dynamic Code-Split 3D Canvas with Static Architectural Fallback */}
                 <div className="relative h-full w-full">
                   <HeroScene />
-                </div>
-
-                {/* Understated Technical Caption */}
-                <div
-                  aria-hidden="true"
-                  className="pointer-events-none gv-tech absolute bottom-3 left-4 text-foreground-secondary"
-                >
-                  GV // 01
-                </div>
-                <div
-                  aria-hidden="true"
-                  className="pointer-events-none gv-tech absolute bottom-3 right-4 text-foreground-secondary"
-                >
-                  IDEA → REALITY
                 </div>
               </div>
             </div>
@@ -185,7 +151,7 @@ export function HeroSection() {
         {/* Bottom Editorial Index Strip */}
         <div
           data-hero-footer
-          className="border-t border-border bg-background/80 backdrop-blur-[2px]"
+          className="border-t border-border bg-background/85 backdrop-blur-[2px]"
         >
           <Container className="flex flex-col gap-2 py-4 sm:flex-row sm:items-center sm:justify-between">
             <p className="gv-tech text-foreground-secondary">

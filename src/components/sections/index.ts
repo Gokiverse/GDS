@@ -1,8 +1,13 @@
 export { AboutSection } from "./AboutSection";
 export { BrandStatement } from "./BrandStatement";
+export { CareersPreviewSection } from "./CareersPreviewSection";
 export { ContactCTA } from "./ContactCTA";
+export { FaqSection } from "./FaqSection";
 export { HeroSection } from "./HeroSection";
+export { InsightsPreviewSection } from "./InsightsPreviewSection";
 export { PortfolioSection } from "./PortfolioSection";
 export { ProcessSection } from "./ProcessSection";
 export { ServicesSection } from "./ServicesSection";
 export { TechnologiesSection } from "./TechnologiesSection";
+export { ValuesSection } from "./ValuesSection";
+export { WhyChooseUsSection } from "./WhyChooseUsSection";

@@ -26,7 +26,8 @@ export const primaryNavItems: readonly NavItem[] = [
   { label: "Services", href: "/services" },
   { label: "Work", href: "/work" },
   { label: "Process", href: "/process" },
-  { label: "Careers", href: "/careers" },
+  { label: "Insights", href: "/insights" },
+  { label: "Contact", href: "/contact" },
 ];
 
 export const ctaNavItem: NavItem = {
@@ -40,6 +41,7 @@ export const footerQuickLinks: readonly NavItem[] = [
   { label: "Services", href: "/services" },
   { label: "Work", href: "/work" },
   { label: "Our Process", href: "/process" },
+  { label: "Insights", href: "/insights" },
   { label: "Careers", href: "/careers" },
   { label: "Contact", href: "/contact" },
 ];
@@ -49,24 +51,14 @@ export const serviceNavItems: readonly NavItem[] = services.map((service) => ({
   href: service.href,
 }));
 
-/**
- * Contact details intentionally remain configurable placeholders.
- * Replace these values only when official company contact details are confirmed.
- */
 export const contactPlaceholders: readonly ContactPlaceholder[] = [
   { label: "Business Email", placeholder: "To be configured" },
   { label: "Phone Number", placeholder: "To be configured" },
   { label: "Location", placeholder: "To be configured" },
 ];
 
-/**
- * Social links stay empty until verified official profile URLs are provided.
- */
 export const socialLinks: readonly SocialLink[] = [];
 
-/**
- * Legal links remain honest placeholders until actual policy pages are published.
- */
 export const legalPlaceholders: readonly LegalItem[] = [
   { label: "Privacy Policy", note: "Pending publication" },
   { label: "Terms & Conditions", note: "Pending publication" },

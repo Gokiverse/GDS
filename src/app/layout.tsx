@@ -41,11 +41,20 @@ export const metadata: Metadata = {
     siteName: siteConfig.name,
     title: defaultTitle,
     description: siteConfig.description,
+    images: [
+      {
+        url: "/images/og-gokiverse.jpg",
+        width: 1200,
+        height: 675,
+        alt: `${siteConfig.name} — ${siteConfig.tagline}`,
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: defaultTitle,
     description: siteConfig.description,
+    images: ["/images/og-gokiverse.jpg"],
   },
   robots: {
     index: true,

@@ -41,9 +41,9 @@ export function ProcessSection() {
           </div>
         </ScrollReveal>
 
-        {/* Scroll-Synced Four-Step Timeline */}
+        {/* Scroll-Synced Seven-Step Timeline */}
         <ProcessTimeline className="mt-14">
-          <ol className="relative grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-4 lg:gap-8">
+          <ol className="relative grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4 lg:gap-7">
             {processSteps.map((step) => (
               <li
                 key={step.number}

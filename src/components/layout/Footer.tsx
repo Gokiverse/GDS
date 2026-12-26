@@ -9,7 +9,7 @@ import {
   socialLinks,
 } from "@/lib/navigation";
 import { siteConfig } from "@/lib/site";
-import { Container, Text } from "@/components/ui";
+import { BrandMark, Container, Text } from "@/components/ui";
 
 async function getCurrentYear(): Promise<number> {
   "use cache";
@@ -29,9 +29,10 @@ export async function Footer() {
           <div className="sm:col-span-2 lg:col-span-4">
             <Link
               href="/"
-              className="inline-block font-display text-xl font-semibold tracking-[-0.03em] text-foreground transition-opacity duration-[var(--duration-fast)] ease-[var(--ease-standard)] hover:opacity-80"
+              className="inline-flex items-center gap-2.5 font-display text-xl font-semibold tracking-[-0.03em] text-foreground transition-opacity duration-[var(--duration-fast)] ease-[var(--ease-standard)] hover:opacity-85"
             >
-              {siteConfig.name}
+              <BrandMark className="h-7" />
+              <span>{siteConfig.name}</span>
             </Link>
             <p className="mt-2 font-display text-sm font-medium text-accent-text">
               {siteConfig.tagline}

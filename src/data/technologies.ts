@@ -3,37 +3,42 @@ import type { TechnologyCategory } from "@/types/content";
 export const technologyCategories: readonly TechnologyCategory[] = [
   {
     number: "01",
-    name: "Frontend Development",
+    name: "Frontend",
     description:
-      "Accessible, responsive interfaces engineered for clarity and speed.",
-    items: ["React", "Next.js", "JavaScript", "TypeScript", "HTML", "CSS"],
+      "Accessible, responsive interfaces engineered for speed and clarity.",
+    items: ["HTML5", "CSS3", "JavaScript", "TypeScript", "React"],
   },
   {
     number: "02",
-    name: "Backend Development",
+    name: "Backend",
     description:
-      "Structured server architecture, APIs, and dependable data systems.",
-    items: ["Python", "Node.js", "REST & APIs", "Databases"],
+      "Maintainable server logic, structured APIs, and dependable services.",
+    items: ["Python", "Java", "Node.js"],
   },
   {
     number: "03",
-    name: "Design & Experience",
+    name: "Database",
     description:
-      "Cohesive visual language and interaction systems built to scale.",
-    items: ["UI/UX Design", "Figma", "Creative Design Systems"],
+      "Reliable relational and document storage modeled for real workloads.",
+    items: ["MySQL", "PostgreSQL", "MongoDB"],
   },
   {
     number: "04",
-    name: "AI & Automation",
+    name: "AI & Data",
     description:
-      "Practical intelligent tools designed to simplify complex operations.",
-    items: ["Machine Learning", "AI Integrations", "Workflow Automation"],
+      "Practical intelligent systems and automation that simplify operations.",
+    items: [
+      "Machine Learning",
+      "Data Science",
+      "Artificial Intelligence",
+      "Automation",
+    ],
   },
   {
     number: "05",
-    name: "Cloud & Infrastructure",
+    name: "Cloud & Deployment",
     description:
-      "Resilient deployment pipelines, hosting, and scalable foundations.",
-    items: ["Cloud Platforms", "Deployment", "Hosting", "Infrastructure"],
+      "Clean version control, automated deployments, and scalable hosting.",
+    items: ["Git", "GitHub", "Vercel", "Netlify", "Cloud Technologies"],
   },
 ];
